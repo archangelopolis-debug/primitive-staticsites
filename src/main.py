@@ -30,7 +30,7 @@ def main():
 
     # # Page Generation Phase:
     # # Compile all Markdown documents under 'content/' recursively into 'public/'.
-    generate_pages_recursive("content", "template.html", "public", basepath)
+    generate_pages_recursive("content", "template.html", dest_dir, basepath)
     print("Page generation complete!")
 
 
