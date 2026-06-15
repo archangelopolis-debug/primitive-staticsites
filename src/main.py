@@ -14,7 +14,7 @@ def main():
     # # Paths definition:
     # # We copy from 'static' directory to target build output 'public' directory.
     src_dir = "static"
-    dest_dir = "public"
+    dest_dir = "docs"
 
     # # Cleansing Phase:
     # # Delete the target public directory if it exists to ensure a clean rebuild slate.
